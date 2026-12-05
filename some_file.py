@@ -1,1 +1,1 @@
-print(This file from GitHub repositoty)
+print("This file is from the GitHub repository")
